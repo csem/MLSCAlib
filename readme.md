@@ -7,7 +7,7 @@ Lucas D. Meier, Felipe Valencia, Cristian-Alexandru Botocan and Damian Vizár 20
 "Taking AI-Based Side-Channel Attacks to a New Dimension" 
 ```
 
-paper which has been submitted to [CASCADE 2025](https://cascade-conference.org/index.html) & Springer-Verlag. The extended version thereof can be found [here](https://eprint.iacr.org/2025/655).
+paper which has been submitted to [CASCADE 2025](https://cascade-conference.org/index.html) & Springer-Verlag [DOI](https://doi.org/10.1007/978-3-032-01405-4_21). The extended version thereof can be found [here](https://eprint.iacr.org/2025/655).
 
 # Documentation
 
