@@ -6,7 +6,7 @@ python-dotenv
 pandas
 dash
 h5py==3.8
-scikit-learn==1.2.2
+scikit-learn==1.5.0
 scipy==1.10.1
 dash_bootstrap_components
 ipynb
