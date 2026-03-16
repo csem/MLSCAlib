@@ -1,6 +1,6 @@
 tensorflow==2.12.0
 matplotlib==3.7.1
-keras==2.12
+keras==3.13.2
 plotly
 python-dotenv
 pandas
