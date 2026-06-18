@@ -13,7 +13,7 @@ ipynb
 torchsummary
 functorch
 chipwhisperer
-pytest==6.2.5
+pytest==9.0.3
 pytest-pythonpath==0.7.4
 pytest-cov==4.0.0
 grad-cam==1.4.6
